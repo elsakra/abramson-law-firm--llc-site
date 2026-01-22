@@ -1,0 +1,88 @@
+{
+  "company": {
+    "name": "Abramson Law Firm",
+    "tagline": null,
+    "description": "Experienced attorney providing comprehensive legal services including contract law, entity formation, sports law, election law, social security benefits, and legal writing. Licensed in Georgia, New York, and District of Columbia with extensive education from Emory University and Washington University.",
+    "phone": null,
+    "email": "michael@abramsonlawfirm.net",
+    "address": null,
+    "hours": null
+  },
+  "branding": {
+    "logo": "https://res.cloudinary.com/dil14r8je/image/upload/v1769108013/auto-site-builder/Abramson%20Law%20Firm%2C%20LLC/image_0.jpg",
+    "primaryColor": "#1e3a5f",
+    "secondaryColor": null
+  },
+  "hero": {
+    "headline": "Abramson Law Firm",
+    "subheadline": "Attorney-at-Law",
+    "cta": {
+      "label": "Contact Us",
+      "href": "/contact"
+    },
+    "secondaryCta": null,
+    "backgroundImage": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=1920&h=1080&fit=crop&q=80",
+    "imageOpacity": 35
+  },
+  "sections": {
+    "about": {
+      "headline": "About",
+      "content": "Attorney Michael Abramson brings extensive education and diverse experience to his practice. He holds a Bachelor of Arts with Highest Honors in History & Political Science from Emory University, a Juris Doctor from Emory University, and a Master of Business Administration from Washington University in St. Louis. His professional experience includes work at Accenture in management consulting, Mitchell and Associates Attorneys-at-Law, and the U.S. Social Security Administration. He is licensed to practice law in Georgia, New York, and the District of Columbia.",
+      "image": "https://plus.unsplash.com/premium_photo-1661328082931-6ff99534f69f?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8bGF3JTIwb2ZmaWNlJTIwaW50ZXJpb3IlMjBwcm9mZXNzaW9uYWx8ZW58MHwwfHx8MTc2OTEwNzkzN3ww&ixlib=rb-4.1.0&q=85",
+      "values": [
+        {
+          "title": "Multi-State Practice",
+          "description": "Licensed in Georgia, New York, and District of Columbia"
+        },
+        {
+          "title": "Diverse Experience",
+          "description": "Background in law, business consulting, and government"
+        },
+        {
+          "title": "Comprehensive Services",
+          "description": "From contract drafting to specialized sports and election law"
+        }
+      ]
+    },
+    "services": {
+      "headline": "Practice Areas"
+    },
+    "team": {
+      "headline": "Our Attorney"
+    },
+    "testimonials": {
+      "headline": "What Our Clients Say"
+    },
+    "contact": {
+      "headline": "Contact Us"
+    }
+  },
+  "navigation": {
+    "items": [
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
+    ],
+    "ctaButton": {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 Abramson Law Firm. All rights reserved.",
+    "socialLinks": {
+      "facebook": null
+    }
+  },
+  "seo": {
+    "title": "HOME | abramson-law-firm",
+    "description": null
+  },
+  "theme": "dark",
+  "vibe": "corporate"
+}
